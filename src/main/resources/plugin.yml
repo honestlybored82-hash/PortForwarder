@@ -1,0 +1,4 @@
+name: PortForwarder
+version: 1.0.0
+main: com.example.portforwarder.PortForwarderPlugin
+description: Forwards port 44598 to the local Minecraft server on 25565.
